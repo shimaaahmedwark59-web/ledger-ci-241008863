@@ -71,5 +71,3 @@ for category in "${!cat_tx[@]}"; do
   printf -- '-%s: %s transactions ($%s approved, %s issues) %s\n' \
     "$category" "$tx_count" "$approved" "$issues" "$tag"
 done | sort
-
-CARD_NUMBER=4111-2222-3333-4444
